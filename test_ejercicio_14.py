@@ -2,7 +2,6 @@
 Pruebas unitarias para el generador de reportes (CSV + JSON).
 """
 
-
 import pytest
 
 from ejercicio_14 import (
@@ -43,7 +42,7 @@ def datos_prueba(tmp_path):
     """Fixture que crea los archivos CSV y JSON de prueba."""
     csv_lineas = [
         "id,nombre,cursos",
-        "E01,Ana,\"101,102\"",
+        'E01,Ana,"101,102"',
         "E02,Luis,101",
         "E03,Maria,",  # Sin cursos
         "E04,Juan,999",  # Curso desconocido
