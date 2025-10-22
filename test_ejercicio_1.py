@@ -4,7 +4,7 @@ Pruebas unitarias para las funciones de cálculo e interpretación de IMC.
 
 import pytest
 
-from ejercicio1 import calcular_imc, interpretar_imc
+from ejercicio_1 import calcular_imc, interpretar_imc
 
 
 def test_calcular_imc_normal():
