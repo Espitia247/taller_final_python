@@ -3,13 +3,7 @@ Módulo para la creación de perfiles de usuario flexibles.
 """
 
 
-
-def crear_perfil(
-        nombre: str,
-        edad: int,
-        *hobbies: str,
-        **redes_sociales: str
-) -> str:
+def crear_perfil(nombre: str, edad: int, *hobbies: str, **redes_sociales: str) -> str:
     """
     Genera un perfil de usuario formateado con datos básicos,
     hobbies ilimitados y redes sociales ilimitadas.
@@ -53,9 +47,11 @@ def main():
     perfil_1 = crear_perfil(
         "Ana",
         28,
-        "Leer", "Senderismo", "Programar",
+        "Leer",
+        "Senderismo",
+        "Programar",
         twitter="@ana_dev",
-        linkedin="/in/anagarcia"
+        linkedin="/in/anagarcia",
     )
     print(perfil_1)
 

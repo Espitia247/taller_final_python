@@ -19,22 +19,17 @@ def test_perfil_completo():
         "  - Linkedin: /in/anagarcia\n"
     )
     resultado = crear_perfil(
-        "Ana", 28,
-        "Leer", "Programar",
-        twitter="@ana_dev",
-        linkedin="/in/anagarcia"
+        "Ana", 28, "Leer", "Programar", twitter="@ana_dev", linkedin="/in/anagarcia"
     )
     assert resultado == perfil_esperado
 
+
 def test_perfil_solo_obligatorios():
     """Prueba la creación de un perfil solo con nombre y edad."""
-    perfil_esperado = (
-        "--- Perfil de Usuario ---\n"
-        "Nombre: Carlos\n"
-        "Edad: 45\n"
-    )
+    perfil_esperado = "--- Perfil de Usuario ---\nNombre: Carlos\nEdad: 45\n"
     resultado = crear_perfil("Carlos", 45)
     assert resultado == perfil_esperado
+
 
 def test_perfil_con_hobbies():
     """Prueba un perfil que incluye hobbies pero no redes."""
@@ -47,6 +42,7 @@ def test_perfil_con_hobbies():
     )
     resultado = crear_perfil("Luis", 22, "Videojuegos")
     assert resultado == perfil_esperado
+
 
 def test_perfil_con_redes():
     """Prueba un perfil que incluye redes pero no hobbies."""
