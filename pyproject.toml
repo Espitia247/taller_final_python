@@ -1,0 +1,16 @@
+[project]
+name = "taller-final-python"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = []
+[tool.ruff]
+# Habilita el formateador de código
+format.enabled = true
+
+[tool.ruff.lint]
+# Define la longitud máxima de línea (opcional, pero recomendado)
+line-length = 88
+# Selecciona las reglas a seguir (E=Errores, F=Pyflakes, W=Advertencias, I=isort)
+select = ["E", "F", "W", "I"]

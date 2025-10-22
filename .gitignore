@@ -1,0 +1,13 @@
+# Entornos virtuales
+.venv/
+venv/
+ENV/
+
+# Caches de Python
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+
+# Archivos de configuración de IDEs
+.vscode/
+.idea/
