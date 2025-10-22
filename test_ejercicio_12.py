@@ -2,7 +2,6 @@
 Pruebas unitarias para el analizador de CSV.
 """
 
-
 import pytest
 
 from ejercicio_12 import analizar_csv
