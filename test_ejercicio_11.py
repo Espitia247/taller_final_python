@@ -5,7 +5,6 @@ Usamos el fixture 'tmp_path' de pytest para crear archivos
 de prueba temporales y aislados.
 """
 
-import pytest
 from rich.console import Console
 
 from ejercicio_11 import agregar_tarea, leer_tareas, mostrar_tareas_rich
