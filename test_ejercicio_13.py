@@ -2,7 +2,6 @@
 Pruebas unitarias para el gestor de inventario con JSON.
 """
 
-
 import pytest
 
 from ejercicio_13 import (
