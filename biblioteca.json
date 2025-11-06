@@ -1,0 +1,22 @@
+[
+    {
+        "libro_id": "001",
+        "titulo": "Cien Años de Soledad",
+        "prestado_a": null
+    },
+    {
+        "libro_id": "002",
+        "titulo": "El Señor de los Anillos",
+        "prestado_a": null
+    },
+    {
+        "libro_id": "003",
+        "titulo": "Python para Dummies",
+        "prestado_a": "Ana Garcia"
+    },
+    {
+        "libro_id": "004",
+        "titulo": "Clean Code",
+        "prestado_a": null
+    }
+]

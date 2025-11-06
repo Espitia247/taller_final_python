@@ -2,7 +2,6 @@
 Pruebas unitarias para el Mini Sistema de Biblioteca (Ejercicio 15).
 """
 
-
 import pytest
 
 from ejercicio_15 import (

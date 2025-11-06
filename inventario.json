@@ -1,0 +1,14 @@
+[
+    {
+        "id": 1,
+        "nombre": "Lata de atun",
+        "cantidad": 30,
+        "precio": 2000.0
+    },
+    {
+        "id": 2,
+        "nombre": "azucar",
+        "cantidad": 17,
+        "precio": 1000.0
+    }
+]

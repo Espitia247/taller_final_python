@@ -1,0 +1,17 @@
+--- Reporte de Cursos por Estudiante ---
+
+Estudiante: Ana Garcia (ID: E001)
+  - [101] Matemáticas Avanzadas
+  - [102] Programación Python
+
+Estudiante: Luis Martinez (ID: E002)
+  - [101] Matemáticas Avanzadas
+  - [103] Bases de Datos SQL
+
+Estudiante: Maria Perez (ID: E003)
+  - No ha tomado cursos.
+
+Estudiante: Juan Diaz (ID: E004)
+  - [102] Programación Python
+  - [999] Curso Desconocido
+
